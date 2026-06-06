@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  FitSense Rehab Coach — Theme Definition
+
+  Dark theme designed for:
+    • High-contrast exercise feedback (skeleton + form scores)
+    • Reduced eye strain during workouts
+    • Medical/health aesthetic with modern material feel
+    
+  Based on Material3 (Material You) dark colour scheme.
+-->
+<resources>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         BASE APPLICATION THEME
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <style name="Theme.FitSense" parent="Theme.Material3.Dark.NoActionBar">
+
+        <!-- Primary colours -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+
+        <!-- Secondary colours -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+
+        <!-- Tertiary colours -->
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorOnTertiary">@color/on_tertiary</item>
+
+        <!-- Background & surface -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        <item name="colorOutline">@color/outline</item>
+
+        <!-- Error colours -->
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/on_error</item>
+
+        <!-- System bars — transparent for edge-to-edge -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Window configuration -->
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+
+        <!-- Enable edge-to-edge rendering -->
+        <item name="android:fitsSystemWindows">true</item>
+    </style>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         SPLASH SCREEN THEME (if needed)
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <style name="Theme.FitSense.Splash" parent="Theme.FitSense">
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+
+</resources>

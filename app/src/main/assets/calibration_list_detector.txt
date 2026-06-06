@@ -1,0 +1,10 @@
+calibration_raw/det_sample_0.raw
+calibration_raw/det_sample_1.raw
+calibration_raw/det_sample_2.raw
+calibration_raw/det_sample_3.raw
+calibration_raw/det_sample_4.raw
+calibration_raw/det_sample_5.raw
+calibration_raw/det_sample_6.raw
+calibration_raw/det_sample_7.raw
+calibration_raw/det_sample_8.raw
+calibration_raw/det_sample_9.raw

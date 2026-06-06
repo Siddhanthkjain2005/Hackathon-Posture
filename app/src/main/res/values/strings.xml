@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  FitSense Rehab Coach — String Resources
+
+  All user-facing strings organized by screen/feature.
+  Ready for i18n/l10n via res/values-xx/ overrides.
+-->
+<resources>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         APP-WIDE
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="app_name">FitSense Rehab Coach</string>
+    <string name="app_tagline">AI-Powered Physiotherapy, Anywhere</string>
+    <string name="app_description">Real-time exercise coaching powered by Qualcomm NPU</string>
+    <string name="powered_by">Powered by Qualcomm® AI Engine</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         NAVIGATION
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="nav_home">Home</string>
+    <string name="nav_exercises">Exercises</string>
+    <string name="nav_session">Session</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         HOME / DASHBOARD SCREEN
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="home_greeting">Welcome back!</string>
+    <string name="home_greeting_first">Welcome to FitSense</string>
+    <string name="home_start_session">Start Session</string>
+    <string name="home_continue_session">Continue Session</string>
+    <string name="home_recent_sessions">Recent Sessions</string>
+    <string name="home_no_sessions">No sessions yet. Start your first exercise!</string>
+    <string name="home_streak_label">Day Streak</string>
+    <string name="home_total_sessions">Total Sessions</string>
+    <string name="home_avg_score">Average Score</string>
+    <string name="home_weekly_goal">Weekly Goal</string>
+    <string name="home_npu_status">NPU Status</string>
+    <string name="home_npu_active">Active — Hardware Accelerated</string>
+    <string name="home_npu_unavailable">Unavailable — Using CPU Fallback</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         EXERCISE SELECTION SCREEN
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="exercise_select_title">Choose Exercise</string>
+    <string name="exercise_select_subtitle">Select an exercise to begin your session</string>
+    <string name="exercise_difficulty_easy">Easy</string>
+    <string name="exercise_difficulty_medium">Medium</string>
+    <string name="exercise_difficulty_hard">Hard</string>
+    <string name="exercise_sets_label">Sets</string>
+    <string name="exercise_reps_label">Reps</string>
+    <string name="exercise_target_label">Target</string>
+    <string name="exercise_start_button">Start Exercise</string>
+    <string name="exercise_instructions_title">Instructions</string>
+    <string name="exercise_tips_title">Tips</string>
+    <string name="exercise_risks_title">Watch Out For</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         EXERCISE NAMES & DESCRIPTIONS
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="exercise_squat_name">Squat</string>
+    <string name="exercise_squat_desc">Stand with feet shoulder-width apart, lower your body by bending knees and hips, then return to standing.</string>
+    <string name="exercise_lunge_name">Forward Lunge</string>
+    <string name="exercise_lunge_desc">Step forward with one leg, lowering your hips until both knees are bent at about 90 degrees.</string>
+    <string name="exercise_bicep_curl_name">Bicep Curl</string>
+    <string name="exercise_bicep_curl_desc">Stand with arms at your sides, curl your forearms up toward your shoulders, then lower back down.</string>
+    <string name="exercise_shoulder_press_name">Shoulder Press</string>
+    <string name="exercise_shoulder_press_desc">Press weights from shoulder height straight up overhead, then lower back to shoulders.</string>
+    <string name="exercise_lateral_raise_name">Lateral Raise</string>
+    <string name="exercise_lateral_raise_desc">Raise arms out to the sides until parallel with the floor, then lower back down slowly.</string>
+    <string name="exercise_knee_extension_name">Knee Extension</string>
+    <string name="exercise_knee_extension_desc">Seated position. Straighten your knee to fully extend your leg, then lower back down with control.</string>
+    <string name="exercise_hip_abduction_name">Hip Abduction</string>
+    <string name="exercise_hip_abduction_desc">Standing or lying, move your leg away from your body midline, then bring it back with control.</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         ACTIVE SESSION / CAMERA SCREEN
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="session_rep_count">Rep %1$d / %2$d</string>
+    <string name="session_set_count">Set %1$d / %2$d</string>
+    <string name="session_angle_display">%1$.0f°</string>
+    <string name="session_rom_label">ROM</string>
+    <string name="session_form_score">Form Score</string>
+    <string name="session_fps">%1$d FPS</string>
+    <string name="session_pause">Pause</string>
+    <string name="session_resume">Resume</string>
+    <string name="session_finish">Finish</string>
+    <string name="session_cancel">Cancel Session</string>
+    <string name="session_cancel_confirm">Are you sure you want to cancel this session? Progress will not be saved.</string>
+    <string name="session_preparing">Preparing camera…</string>
+    <string name="session_loading_model">Loading AI models…</string>
+    <string name="session_position_yourself">Position yourself in the frame</string>
+    <string name="session_ready">Ready! Begin your exercise.</string>
+    <string name="session_great_form">Great form! Keep it up!</string>
+    <string name="session_adjust_form">Adjust your form</string>
+    <string name="session_stop_exercise">Stop! Unsafe angle detected.</string>
+    <string name="session_set_complete">Set complete! Rest for a moment.</string>
+    <string name="session_exercise_complete">Exercise complete!</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         SESSION SUMMARY SCREEN
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="summary_title">Session Summary</string>
+    <string name="summary_duration">Duration</string>
+    <string name="summary_total_reps">Total Reps</string>
+    <string name="summary_total_sets">Total Sets</string>
+    <string name="summary_avg_rom">Avg ROM</string>
+    <string name="summary_max_rom">Max ROM</string>
+    <string name="summary_min_rom">Min ROM</string>
+    <string name="summary_form_score">Form Score</string>
+    <string name="summary_calories">Est. Calories</string>
+    <string name="summary_save">Save Session</string>
+    <string name="summary_discard">Discard</string>
+    <string name="summary_share">Share Results</string>
+    <string name="summary_feedback_excellent">Excellent work! Your form was outstanding.</string>
+    <string name="summary_feedback_good">Good session! Minor adjustments can improve your form.</string>
+    <string name="summary_feedback_needs_work">Keep practicing! Focus on the form corrections below.</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         PROGRESS / HISTORY SCREEN
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="progress_title">Your Progress</string>
+    <string name="progress_chart_rom">Range of Motion Over Time</string>
+    <string name="progress_chart_reps">Reps Per Session</string>
+    <string name="progress_chart_form">Form Score Trend</string>
+    <string name="progress_time_week">Week</string>
+    <string name="progress_time_month">Month</string>
+    <string name="progress_time_all">All Time</string>
+    <string name="progress_empty">Complete your first session to see progress charts.</string>
+    <string name="progress_improvement">%1$+.1f%% since last session</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         SETTINGS SCREEN
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_category_general">General</string>
+    <string name="settings_category_ai">AI Engine</string>
+    <string name="settings_category_about">About</string>
+    <string name="settings_sound_enabled">Sound Effects</string>
+    <string name="settings_sound_desc">Play audio cues during exercises</string>
+    <string name="settings_haptic_enabled">Haptic Feedback</string>
+    <string name="settings_haptic_desc">Vibrate on rep completion and form alerts</string>
+    <string name="settings_voice_enabled">Voice Coaching</string>
+    <string name="settings_voice_desc">Spoken instructions during sessions</string>
+    <string name="settings_npu_runtime">NPU Runtime</string>
+    <string name="settings_npu_desc">Qualcomm Hexagon DSP acceleration</string>
+    <string name="settings_runtime_cpu">CPU</string>
+    <string name="settings_runtime_gpu">GPU</string>
+    <string name="settings_runtime_dsp">DSP (NPU)</string>
+    <string name="settings_show_skeleton">Show Skeleton Overlay</string>
+    <string name="settings_show_angles">Show Joint Angles</string>
+    <string name="settings_show_fps">Show FPS Counter</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_build">Build</string>
+    <string name="settings_clear_data">Clear All Data</string>
+    <string name="settings_clear_confirm">This will delete all session history and progress. This action cannot be undone.</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         PERMISSIONS
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="permission_camera_title">Camera Access Required</string>
+    <string name="permission_camera_rationale">FitSense needs camera access to analyse your exercise form in real time. Video is processed on-device and never leaves your device.</string>
+    <string name="permission_camera_denied">Camera permission denied. Please enable it in Settings to use pose estimation.</string>
+    <string name="permission_grant">Grant Permission</string>
+    <string name="permission_settings">Open Settings</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         COMMON / SHARED
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading…</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_model_load">Failed to load AI model. Please restart the app.</string>
+    <string name="error_camera">Camera initialization failed.</string>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         CONTENT DESCRIPTIONS (Accessibility)
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <string name="cd_app_logo">FitSense Rehab Coach logo</string>
+    <string name="cd_exercise_thumbnail">Exercise illustration</string>
+    <string name="cd_camera_preview">Camera preview showing exercise form</string>
+    <string name="cd_skeleton_overlay">Skeleton overlay showing detected pose</string>
+    <string name="cd_angle_arc">Joint angle measurement arc</string>
+    <string name="cd_progress_chart">Progress chart</string>
+    <string name="cd_difficulty_badge">Exercise difficulty level</string>
+    <string name="cd_npu_indicator">NPU acceleration status indicator</string>
+
+</resources>

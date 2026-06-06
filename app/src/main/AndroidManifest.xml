@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  FitSense Rehab Coach — Android Manifest
+  
+  Declares application components, permissions, and hardware requirements
+  for the AI-powered physiotherapy coaching application.
+  
+  Target Platform: Qualcomm RB3 Gen 2 (arm64-v8a, Hexagon NPU)
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         PERMISSIONS
+         ═══════════════════════════════════════════════════════════════════════ -->
+
+    <!-- Camera: required for real-time pose estimation -->
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <!-- Internet: for future cloud sync and model updates -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Storage: legacy support for saving session exports (API < 29) -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28"
+        tools:ignore="ScopedStorage" />
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         HARDWARE FEATURES
+         ═══════════════════════════════════════════════════════════════════════ -->
+
+    <!-- Camera2 API required for CameraX pose estimation pipeline -->
+    <uses-feature
+        android:name="android.hardware.camera2"
+        android:required="true" />
+
+    <!-- Autofocus for sharp pose detection frames -->
+    <uses-feature
+        android:name="android.hardware.camera.autofocus"
+        android:required="false" />
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         APPLICATION
+         ═══════════════════════════════════════════════════════════════════════ -->
+
+    <application
+        android:name=".FitSenseApp"
+        android:allowBackup="true"
+        android:hardwareAccelerated="true"
+        android:icon="@android:drawable/sym_def_app_icon"
+        android:label="@string/app_name"
+        android:roundIcon="@android:drawable/sym_def_app_icon"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FitSense"
+        android:largeHeap="true"
+        tools:targetApi="34">
+
+        <!-- Qualcomm CDSP RPC bridge required by SNPE/QNN HTP runtimes. -->
+        <uses-native-library
+            android:name="libcdsprpc.so"
+            android:required="false" />
+
+        <!-- ─── Main Activity ────────────────────────────────────────────── -->
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:windowSoftInputMode="adjustResize">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  FitSense Rehab Coach — Design System Colors
+
+  Color palette inspired by medical/health aesthetics with a modern dark theme.
+  Primary: Electric Teal — conveys technology and health
+  Secondary: Soft Coral — warmth and encouragement
+  Accent: Success Green / Warning Amber / Error Red for feedback states
+-->
+<resources>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         PRIMARY PALETTE — Electric Teal
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <color name="primary">#FF00E5CC</color>
+    <color name="primary_light">#FF33EBDB</color>
+    <color name="primary_dark">#FF00B8A3</color>
+    <color name="primary_variant">#FF009688</color>
+    <color name="on_primary">#FF000000</color>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         SECONDARY PALETTE — Soft Coral
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <color name="secondary">#FFFF7F6B</color>
+    <color name="secondary_light">#FFFF9E8C</color>
+    <color name="secondary_dark">#FFE85D4A</color>
+    <color name="on_secondary">#FF000000</color>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         TERTIARY PALETTE — Royal Purple
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <color name="tertiary">#FFB388FF</color>
+    <color name="tertiary_light">#FFD1B3FF</color>
+    <color name="tertiary_dark">#FF9162E4</color>
+    <color name="on_tertiary">#FF000000</color>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         BACKGROUND & SURFACE — Dark Theme
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <color name="background">#FF0A0E14</color>
+    <color name="surface">#FF121820</color>
+    <color name="surface_variant">#FF1A2332</color>
+    <color name="surface_elevated">#FF1E2A3A</color>
+    <color name="on_background">#FFE1E6EB</color>
+    <color name="on_surface">#FFE1E6EB</color>
+    <color name="on_surface_variant">#FF8B98A8</color>
+    <color name="outline">#FF2E3D4F</color>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         SEMANTIC / FEEDBACK COLORS
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- Success — correct form / good range of motion -->
+    <color name="success">#FF4CAF50</color>
+    <color name="success_light">#FF81C784</color>
+    <color name="on_success">#FF000000</color>
+
+    <!-- Warning — approaching unsafe angle / form correction needed -->
+    <color name="warning">#FFFFB74D</color>
+    <color name="warning_light">#FFFFE082</color>
+    <color name="on_warning">#FF000000</color>
+
+    <!-- Error — unsafe form / stop exercise -->
+    <color name="error">#FFEF5350</color>
+    <color name="error_light">#FFFF8A80</color>
+    <color name="on_error">#FF000000</color>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         EXERCISE DIFFICULTY BADGES
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <color name="difficulty_easy">#FF66BB6A</color>
+    <color name="difficulty_medium">#FFFFCA28</color>
+    <color name="difficulty_hard">#FFEF5350</color>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         SKELETON OVERLAY COLORS
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <color name="skeleton_bone">#FF00E5CC</color>
+    <color name="skeleton_joint">#FFFFFFFF</color>
+    <color name="skeleton_joint_warning">#FFFFB74D</color>
+    <color name="skeleton_joint_danger">#FFEF5350</color>
+    <color name="skeleton_arc">#8000E5CC</color>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         CHART / GRAPH COLORS
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <color name="chart_line_primary">#FF00E5CC</color>
+    <color name="chart_line_secondary">#FFFF7F6B</color>
+    <color name="chart_fill_primary">#4000E5CC</color>
+    <color name="chart_fill_secondary">#40FF7F6B</color>
+    <color name="chart_grid">#1AFFFFFF</color>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         QUALCOMM BRANDING
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <color name="qualcomm_blue">#FF3253DC</color>
+    <color name="qualcomm_red">#FFED1C24</color>
+
+</resources>

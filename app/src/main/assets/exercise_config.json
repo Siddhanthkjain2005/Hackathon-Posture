@@ -1,0 +1,95 @@
+{
+  "exercises": [
+    {
+      "id": 1,
+      "title": "Squat",
+      "type": "SQUAT",
+      "primaryJoint": "LEFT_KNEE",
+      "upThreshold": 160.0,
+      "downThreshold": 90.0,
+      "romMinTarget": 80.0,
+      "romMaxTarget": 170.0,
+      "safeAngleMin": 80.0,
+      "safeAngleMax": 175.0,
+      "difficulty": "MEDIUM"
+    },
+    {
+      "id": 2,
+      "title": "Lunge",
+      "type": "LUNGE",
+      "primaryJoint": "LEFT_KNEE",
+      "upThreshold": 150.0,
+      "downThreshold": 100.0,
+      "romMinTarget": 70.0,
+      "romMaxTarget": 150.0,
+      "safeAngleMin": 70.0,
+      "safeAngleMax": 160.0,
+      "difficulty": "MEDIUM"
+    },
+    {
+      "id": 3,
+      "title": "Push-Up",
+      "type": "PUSHUP",
+      "primaryJoint": "LEFT_ELBOW",
+      "upThreshold": 150.0,
+      "downThreshold": 90.0,
+      "romMinTarget": 60.0,
+      "romMaxTarget": 150.0,
+      "safeAngleMin": 60.0,
+      "safeAngleMax": 165.0,
+      "difficulty": "HARD"
+    },
+    {
+      "id": 4,
+      "title": "Shoulder Raise",
+      "type": "SHOULDER_RAISE",
+      "primaryJoint": "LEFT_SHOULDER_ABDUCTION",
+      "upThreshold": 75.0,
+      "downThreshold": 30.0,
+      "romMinTarget": 45.0,
+      "romMaxTarget": 90.0,
+      "safeAngleMin": 20.0,
+      "safeAngleMax": 100.0,
+      "difficulty": "EASY"
+    },
+    {
+      "id": 5,
+      "title": "Arm Stretch",
+      "type": "ARM_STRETCH",
+      "primaryJoint": "LEFT_ELBOW",
+      "upThreshold": 150.0,
+      "downThreshold": 110.0,
+      "romMinTarget": 40.0,
+      "romMaxTarget": 150.0,
+      "safeAngleMin": 40.0,
+      "safeAngleMax": 170.0,
+      "difficulty": "EASY"
+    },
+    {
+      "id": 6,
+      "title": "Knee Raise",
+      "type": "KNEE_RAISE",
+      "primaryJoint": "LEFT_HIP",
+      "upThreshold": 140.0,
+      "downThreshold": 90.0,
+      "romMinTarget": 50.0,
+      "romMaxTarget": 140.0,
+      "safeAngleMin": 50.0,
+      "safeAngleMax": 150.0,
+      "difficulty": "EASY"
+    },
+    {
+      "id": 7,
+      "title": "Bicep Curl",
+      "type": "BICEP_CURL",
+      "primaryJoint": "LEFT_ELBOW",
+      "upThreshold": 150.0,
+      "downThreshold": 70.0,
+      "romMinTarget": 80.0,
+      "romMaxTarget": 150.0,
+      "safeAngleMin": 65.0,
+      "safeAngleMax": 160.0,
+      "difficulty": "EASY"
+    }
+  ]
+}
